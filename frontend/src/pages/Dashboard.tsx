@@ -31,7 +31,7 @@ export default function Dashboard() {
     { label: 'Total Errors', value: s ? formatNumber(s.total_errors) : '—', icon: AlertTriangle, color: 'text-red-400', bg: 'bg-red-500/10' },
     { label: 'Error Rate', value: s ? `${s.error_rate}%` : '—', icon: TrendingUp, color: s && s.error_rate > 10 ? 'text-red-400' : 'text-green-400', bg: s && s.error_rate > 10 ? 'bg-red-500/10' : 'bg-green-500/10' },
     { label: 'Avg Latency', value: s ? `${s.average_latency_ms}ms` : '—', icon: Clock, color: s && s.average_latency_ms > 1000 ? 'text-yellow-400' : 'text-green-400', bg: s && s.average_latency_ms > 1000 ? 'bg-yellow-500/10' : 'bg-green-500/10' },
-    { label: 'Req/sec', value: s ? s.requests_per_second.toFixed(1) : '—', icon: Zap, color: 'text-purple-400', bg: 'bg-purple-500/10' },
+    { label: 'Req/sec', value: s ? s.requests_per_second.toFixed(2) : '—', icon: Zap, color: 'text-purple-400', bg: 'bg-purple-500/10' },
     { label: 'Slow Requests', value: s ? formatNumber(s.slow_requests) : '—', icon: Server, color: 'text-orange-400', bg: 'bg-orange-500/10' },
   ]
 
